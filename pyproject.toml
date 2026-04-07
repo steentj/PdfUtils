@@ -1,0 +1,9 @@
+[project]
+name = "denkraum-platon-nafplio-2026"
+version = "0.1.0"
+description = "Et lille program, der splitter pdf med 2 sider til ensidede pdf"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "pymupdf>=1.27.2.2",
+]
